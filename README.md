@@ -24,12 +24,12 @@ pip install cryptography
 
 ## How to Run
 ```
-python gizli_sifre.py
+python encoder.py
 ```
 
 ## File Structure
 ```
-gizli_sifre.py
+encoder.py
 README.md
 ```
 
